@@ -1,5 +1,7 @@
 # Release Notes
 
+----
+
 **Changes in JSparklines 1.0.4 (September 8. 2014):**
 
  * BUG FIX: Fixed a bug in the NimbusCheckBoxRenderer.
