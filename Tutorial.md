@@ -1,4 +1,4 @@
-# Using JSparklines [ ](# )
+# Tutorial [ ](# )
 
 ----
 
