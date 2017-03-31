@@ -4,7 +4,7 @@
 
 **Changes in JSparklines 1.0.9 (March 31. 2017):**
 
-* FEATURE IMPROVEMENT: Minor Javadoc corrections.
+* FEATURE IMPROVEMENT: Minor JavaDoc corrections.
 
 ----
 
